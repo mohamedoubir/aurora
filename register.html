@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aurora - Créez votre compte</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+
+</head>
+<body>
+
+    <header>
+        <div class="logo">
+            <span class="logo-icon"><i class="fa-solid fa-bolt-lightning" style="color: rgb(255, 255, 255);"></i></span> Aurora
+        </div>
+        <div class="nav-link">
+            Vous avez déjà un compte ? <a href="index.html">Se connecter &rarr;</a>
+        </div>
+    </header>
+
+    <div class="main-container">
+        <div class="card">
+            <span class="badge"><i class="fa-solid fa-paper-plane" style="color: #4f46e5; margin: 2px 4px 0px 0px;"></i> Essai gratuit de 14 jours</span>
+            <h1>Créez votre compte</h1>
+            <p class="subtitle">Aucune carte bancaire requise. Annulez à tout moment.</p>
+
+            <div class="social-buttons">
+                <button class="btn-social"><i class="fa-brands fa-google" style="color: rgb(0, 0, 0);"></i> Google</button>
+                <button class="btn-social"><i class="fa-brands fa-github" style="color: rgb(0, 0, 0);"></i> GitHub</button>
+            </div>
+
+            <div class="divider">ou s'inscrire avec l'e-mail</div>
+
+            <form>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label>Prénom</label>
+                        <div class="input-wrapper">
+                            <input type="text" placeholder="Jean" required>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label>Nom</label>
+                        <div class="input-wrapper">
+                            <input type="text" placeholder="Dupont" required>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>E-mail professionnel</label>
+                    <div class="input-wrapper">
+                        <input type="email" placeholder="vous@entreprise.com" required>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Téléphone <span style="color:#9ca3af; font-size:12px;">(facultatif)</span></label>
+                    <div class="input-wrapper">
+                        <input type="tel" placeholder="+33 6 00 00 00 00">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Qu'est-ce qui vous décrit le mieux ?</label>
+                    <div class="input-wrapper">
+                        <select required>
+                            <option value="" disabled selected>Sélectionnez votre rôle</option>
+                            <option value="developer">Développeur</option>
+                            <option value="manager">Manager</option>
+                            <option value="designer">Designer</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label>Mot de passe</label>
+                    <div class="input-wrapper">
+                        <input type="password" placeholder="Min. 8 caractères" minlength="8" required>
+                    </div>
+                </div>
+
+                <div class="checkbox-group">
+                    <input type="checkbox" id="terms" required>
+                    <label for="terms">J'accepte les <a href="#">Conditions d'utilisation</a> et la <a href="#">Politique de confidentialité</a></label>
+                </div>
+
+                <div class="checkbox-group">
+                    <input type="checkbox" id="marketing">
+                    <label for="marketing">Recevoir des conseils et actualités du produit</label>
+                </div>
+
+                <button type="submit" class="btn-primary">Créer un compte gratuit &rarr;</button>
+            </form>
+
+            <p class="subtitle" style="font-size: 12px; margin-bottom: 20px;">
+                En vous inscrivant, vous confirmez avoir lu et accepté nos <a href="#" style="color:#4f46e5; text-decoration:none;">Conditions</a> et notre <a href="#" style="color:#4f46e5; text-decoration:none;">Politique de confidentialité</a>.
+            </p>
+
+            <p class="footer-text">Vous avez déjà un compte ? <a href="index.html">Se connecter</a></p>
+
+            <div class="security-badges">
+                <div class="badge-sec"><i class="fa-solid fa-calendar-days" style="color: #4f46e5;"></i> 14 jours gratuits</div>
+                <div class="badge-sec"><i class="fa-solid fa-credit-card" style="color: #4f46e5;"></i> Sans carte bancaire</div>
+                <div class="badge-sec"><i class="fa-solid fa-arrows-rotate" style="color: #4f46e5;"></i> Annulez à tout moment</div>
+            </div>
+        </div>
+    </div>
+
+</body>
+</html>
